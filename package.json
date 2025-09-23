@@ -1,5 +1,5 @@
 {
-  "name": "discord-webhook-manager",
+  "name": "@lorayazilimltd/discord-webhook-manager",
   "version": "1.0.0",
   "description": "🚀 Easy Discord webhook manager with full TypeScript support. Send messages, embeds & files without discord.js dependency.",
   "main": "dist/index.js",

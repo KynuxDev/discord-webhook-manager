@@ -21,21 +21,21 @@ Easy-to-use Discord webhook client for Node.js with full TypeScript support. Sen
 ## 📦 Installation
 
 ```bash
-npm install discord-webhook-manager
+npm install @lorayazilimltd/discord-webhook-manager
 ```
 
 ```bash
-yarn add discord-webhook-manager
+yarn add @lorayazilimltd/discord-webhook-manager
 ```
 
 ```bash
-pnpm add discord-webhook-manager
+pnpm add @lorayazilimltd/discord-webhook-manager
 ```
 
 ## 🎯 Quick Start
 
 ```typescript
-import { WebhookClient, EmbedBuilder } from 'discord-webhook-manager';
+import { WebhookClient, EmbedBuilder } from '@lorayazilimltd/discord-webhook-manager';
 
 // Initialize webhook client
 const webhook = new WebhookClient('YOUR_WEBHOOK_URL');
@@ -266,7 +266,7 @@ await webhook.send('Hello Discord!');
 ### Rich Embed
 
 ```typescript
-import { WebhookClient, EmbedBuilder, Colors } from 'discord-webhook-manager';
+import { WebhookClient, EmbedBuilder, Colors } from '@lorayazilimltd/discord-webhook-manager';
 
 const webhook = new WebhookClient('YOUR_WEBHOOK_URL');
 
@@ -402,7 +402,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 🔗 Links
 
-- [npm package](https://www.npmjs.com/package/discord-webhook-manager)
+- [npm package](https://www.npmjs.com/package/@lorayazilimltd/discord-webhook-manager)
 - [GitHub repository](https://github.com/KynuxDev/discord-webhook-manager)
 - [Discord Developer Portal](https://discord.com/developers/docs/resources/webhook)
 
