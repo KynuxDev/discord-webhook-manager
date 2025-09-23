@@ -1,0 +1,67 @@
+{
+  "name": "discord-webhook-manager",
+  "version": "1.0.0",
+  "description": "🚀 Easy Discord webhook manager with full TypeScript support. Send messages, embeds & files without discord.js dependency.",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist-esm/index.js",
+      "require": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "npm run clean && npm run build:cjs && npm run build:esm && npm run build:types",
+    "build:cjs": "tsc -p tsconfig.json",
+    "build:esm": "tsc -p tsconfig.esm.json",
+    "build:types": "tsc -p tsconfig.types.json",
+    "clean": "rimraf dist dist-esm",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "dev": "vitest --watch",
+    "lint": "eslint src/**/*.ts",
+    "prepare": "npm run build"
+  },
+  "keywords": [
+    "discord",
+    "webhook",
+    "embed",
+    "bot",
+    "typescript",
+    "discord-api",
+    "message",
+    "notification"
+  ],
+  "author": "KynuxDev <contact@kynux.dev>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/KynuxDev/discord-webhook-manager.git"
+  },
+  "bugs": {
+    "url": "https://github.com/KynuxDev/discord-webhook-manager/issues"
+  },
+  "homepage": "https://github.com/KynuxDev/discord-webhook-manager#readme",
+  "dependencies": {
+    "undici": "^6.19.8",
+    "form-data": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.5.4",
+    "@typescript-eslint/eslint-plugin": "^8.4.0",
+    "@typescript-eslint/parser": "^8.4.0",
+    "eslint": "^9.9.1",
+    "rimraf": "^6.0.1",
+    "typescript": "^5.5.4",
+    "vitest": "^2.0.5"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
